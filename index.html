@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background" id="background"></div>
+    <header>
+        <div class="container">
+            <h1>张伟的个人主页</h1>
+            <nav>
+                <ul>
+                    <li><a href="#about">关于我</a></li>
+                    <li><a href="#portfolio">作品集</a></li>
+                    <li><a href="#contact">联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2>关于我</h2>
+                <div class="profile">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=150&q=80" alt="张伟" class="profile-img">
+                    <div class="profile-info">
+                        <h3>张伟</h3>
+                        <p>资深前端开发工程师，拥有5年以上Web开发经验。专注于创建优雅、高性能的用户界面，擅长React、Vue.js和现代JavaScript技术栈。热爱技术创新，致力于通过代码解决实际问题。</p>
+                        <p>在大型互联网公司担任高级工程师职位，参与过多个千万级用户产品的开发与优化工作。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2>作品集</h2>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="电商平台">
+                        <div class="gallery-caption">
+                            <h3>电商平台</h3>
+                            <p>基于React构建的现代化电商平台，支持百万级并发访问。</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="数据分析仪表板">
+                        <div class="gallery-caption">
+                            <h3>数据分析仪表板</h3>
+                            <p>实时数据可视化平台，集成多种图表库，帮助企业决策。</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="移动应用">
+                        <div class="gallery-caption">
+                            <h3>移动应用</h3>
+                            <p>跨平台移动应用，使用React Native开发，支持iOS和Android。</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=300&h=200&q=80" alt="企业管理系统">
+                        <div class="gallery-caption">
+                            <h3>企业管理系统</h3>
+                            <p>定制化企业管理解决方案，提升办公效率30%以上。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>联系方式</h2>
+                <div class="contact-info">
+                    <p>邮箱: <a href="mailto:zhangwei@example.com">zhangwei@example.com</a></p>
+                    <p>电话: <a href="tel:+8613800138000">+86 138 0013 8000</a></p>
+                    <p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/zhangwei</a></p>
+                    <p>GitHub: <a href="#" target="_blank">github.com/zhangwei</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 留言区域 -->
+        <section id="message" class="section">
+            <div class="container">
+                <h2>给我留言</h2>
+                <form id="messageForm" class="message-form">
+                    <div class="form-group">
+                        <label for="name">姓名 *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱 *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">主题</label>
+                        <input type="text" id="subject" name="subject">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言内容 *</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">发送留言</button>
+                </form>
+                <div id="messageStatus" class="message-status"></div>
+                <div class="mcp-info">
+                    <p>留言将通过MCP服务器安全传输和存储</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 张伟. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
